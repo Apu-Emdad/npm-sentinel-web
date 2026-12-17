@@ -70,6 +70,10 @@ src/
   theme/          Mantine theme and global CSS
 ```
 
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
 ## License
 
-MIT
+[MIT](LICENSE)
